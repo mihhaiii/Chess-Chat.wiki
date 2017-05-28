@@ -1,1 +1,1 @@
-asd
+* [Google Coding Standards](https://google.github.io/styleguide/javaguide.html)
