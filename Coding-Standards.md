@@ -2,6 +2,6 @@
 
 * Strategy design pattern
 
-    public interface Strategy {
+   <pre> public interface Strategy {
         public int doOperation(int num1, int num2);
-    }
+    } </pre>
